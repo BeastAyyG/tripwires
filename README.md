@@ -44,7 +44,6 @@ we plant things a legitimate agent should never touch and watch for contact.
 ## Quickstart
 
 ```bash
-cd tripwire-prototype
 python3 demo.py        # CLI: benign run, attack run, bonus bait-follow run
 ```
 
